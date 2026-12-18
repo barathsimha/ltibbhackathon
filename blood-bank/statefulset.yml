@@ -8,11 +8,11 @@ spec:
   replicas: 1
   selector:
     matchLabels:
-      app: bankapp
+      app: bankapp-db
   template:
     metadata:
       labels:
-        app: bankapp
+        app: bankapp-db
     spec:
       containers:
       - name: bankapp-container
